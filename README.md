@@ -17,11 +17,11 @@
 - 🚨 **Live alerts** from the official Notify NYC / Everbridge RSS feed
 - 🇬🇧 **English only** — filters out multilingual duplicates automatically
 - 🎨 **Color coded by category:**
-  - 🟠 Orange — Infrastructure (gas, water, power)
-  - 🟡 Yellow — Traffic disruptions
-  - 🔵 Blue — MTA / Transit
-  - 🔴 Red — Emergency / Safety
-  - 🟢 Green — Public health / All clear
+  - 🟠 Orange: Infrastructure (gas, water, power)
+  - 🟡 Yellow: Traffic disruptions
+  - 🔵 Blue: MTA / Transit
+  - 🔴 Red: Emergency / Safety
+  - 🟢 Green: Public health / All clear
 - 📋 Cycles through multiple alerts (3, 5, or 8)
 - ⏱️ Refreshes every 5 minutes
 - No API key required
